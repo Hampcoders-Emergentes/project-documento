@@ -29,18 +29,19 @@
     <tr>
       <th style="border:1px solid #000; padding:6px 12px; text-align:center;">Alumno</th>
       <th style="border:1px solid #000; padding:6px 12px; text-align:center;">Código</th>
+      <th style="border:1px solid #000; padding:6px 12px; text-align:center;">Carrera</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Cesar Augusto Arostegui Alzamora</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U202114548</td></tr>
-    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Vanessa May Lang Choy Robles</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U202317450</td></tr>
-    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Natalia Ximena Valverde Portuguez</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U20231A816</td></tr>
-    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Leandro Saul Contreras López</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U20231E215</td></tr>
-    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Ivo Marcelo Machado Bracamonte</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U20231C368</td></tr>
+    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Cesar Augusto Arostegui Alzamora</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U202114548</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Ingeniería de Software</td></tr>
+    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Vanessa May Lang Choy Robles</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U202317450</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Ingeniería de Software</td></tr>
+    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Natalia Ximena Valverde Portuguez</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U20231A816</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Ingeniería de Software</td></tr>
+    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Leandro Saul Contreras López</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U20231E215</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Ingeniería de Software</td></tr>
+    <tr><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Ivo Marcelo Machado Bracamonte</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">U20231C368</td><td style="border:1px solid #000; padding:6px 12px; text-align:center;">Ingeniería de Software</td></tr>
   </tbody>
 </table>
 
-<div style="text-align:center; margin-top:18px;"> Octubre  2026 </div>
+<div style="text-align:center; margin-top:18px;"> Diciembre 2026 </div>
 
 <hr>
 
@@ -212,8 +213,8 @@ A continuación se presenta la evidencia correspondiente a la entrega TB2, con h
   - [6.4. Applications UX/UI Design](#64-applications-uxui-design)
     - [6.4.1. Applications Wireframes](#641-applications-wireframes)
     - [6.4.2. Applications Wireflow Diagrams](#642-applications-wireflow-diagrams)
-    - [6.4.2. Applications Mock-ups](#642-applications-mock-ups)
-    - [6.4.3. Applications User Flow Diagrams](#643-applications-user-flow-diagrams)
+    - [6.4.3. Applications Mock-ups](#643-applications-mock-ups)
+    - [6.4.4. Applications User Flow Diagrams](#644-applications-user-flow-diagrams)
   - [6.5. Applications Prototyping](#65-applications-prototyping)
 - [Capítulo VII: Product Implementation, Validation & Deployment](#capítulo-vii-product-implementation-validation--deployment)
   - [7.1. Software Configuration Management](#71-software-configuration-management)
@@ -241,6 +242,8 @@ A continuación se presenta la evidencia correspondiente a la entrega TB2, con h
   - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
+  - [Lámina del equipo para el Final Project Keynote](#lámina-del-equipo-para-el-final-project-keynote)
+  - [Términos y Condiciones y Política de Privacidad](#términos-y-condiciones-y-política-de-privacidad)
   - [Servicios desplegados en el Sprint 1](#servicios-desplegados-en-el-sprint-1)
 
 # Student Outcome
@@ -620,6 +623,8 @@ En esta sección se presenta el diseño de las entrevistas por segmento objetivo
 - ¿Qué tan dispuesto estarías a formar parte de una red de locales y proveedores certificados con estándares comunes de seguridad eléctrica?
 
 ### 2.2.2. Registro de entrevistas
+
+En la fase de descubrimiento se registraron tres entrevistas por segmento. Para trabajadores constan Mark Mori, Anyelina Rivera y Akemy Garcia. Para Managers constan Juan Carrión, Brayan Serna y Renzo Llontop. El distrito no consta en las fichas. La cobertura de la validación posterior de prototipos se presenta por separado en la [sección 7.3.2](#732-registro-de-entrevistas).
 
 **Segmento #1: Trabajadores del Local (Staff Operativo y de Limpieza)**
 
@@ -1510,7 +1515,7 @@ Gestiona el registro, autenticación, autorización, roles y control de acceso d
 
 \
 
-![](assets-emergentes/IAM-Canvas.PNG)
+![](assets-emergentes/IAM-Canvas.png)
 
 ---
 
@@ -1522,7 +1527,7 @@ Administra los perfiles de usuario y sus preferencias personales, incluyendo la 
 
 \
 
-![](assets-emergentes/Profiles-canvas.png.PNG)
+![Lienzo del contexto Profiles](assets-emergentes/Profiles-canvas.png)
 
 ---
 
@@ -1534,7 +1539,7 @@ Gestiona los planes de suscripción, activaciones, renovaciones, suspensiones y 
 
 \
 
-![](assets-emergentes/Subscriptions-canvas.PNG)
+![](assets-emergentes/Subscriptions-canvas.png)
 
 ---
 
@@ -1546,7 +1551,7 @@ Administra los locales, áreas eléctricas y equipos que forman parte de la infr
 
 \
 
-![](assets-emergentes/Store-Electrical_canvas.PNG)
+![](assets-emergentes/Store-Electrical_canvas.png)
 
 ---
 
@@ -1558,7 +1563,7 @@ Gestiona el registro, vinculación, configuración, conectividad y estado operat
 
 \
 
-![](assets-emergentes/IoT-canvas.PNG)
+![](assets-emergentes/IoT-canvas.png)
 
 ---
 
@@ -1570,7 +1575,7 @@ Recibe y valida las mediciones eléctricas, evalúa el estado de los equipos y d
 
 \
 
-![](assets-emergentes/Electrical-canvas.PNG)
+![](assets-emergentes/Electrical-canvas.png)
 
 ---
 
@@ -1582,7 +1587,7 @@ Gestiona la creación, clasificación y ciclo de vida de las alertas generadas p
 
 \
 
-![](assets-emergentes/Alert-canvas.PNG)
+![](assets-emergentes/Alert-canvas.png)
 
 ---
 
@@ -1594,7 +1599,7 @@ Distribuye alertas y notificaciones a los usuarios mediante los canales disponib
 
 \
 
-![](assets-emergentes/Notifications-canvas.PNG)
+![](assets-emergentes/Notifications-canvas.png)
 
 ---
 
@@ -1606,7 +1611,7 @@ Registra y analiza el consumo energético, calcula costos y gestiona solicitudes
 
 \
 
-![](assets-emergentes/Energy-canvas.PNG)
+![](assets-emergentes/Energy-canvas.png)
 
 ---
 
@@ -1618,7 +1623,7 @@ Consolida información del sistema para generar indicadores, tendencias, resúme
 
 \
 
-![](assets-emergentes/Analytics-canvas.PNG)
+![](assets-emergentes/Analytics-canvas.png)
 
 ---
 
@@ -7944,6 +7949,14 @@ Los wireframes de la versión Mobile Web Browser adaptan la misma estructura de 
 
 Los wireframes muestran la estructura y disposición de los elementos en la landing page, incluyendo encabezados, secciones de contenido, botones de acción y áreas de navegación. Estos diseños preliminares sirven como guía para el desarrollo visual y funcional, asegurando que la experiencia del usuario sea coherente y efectiva.
 
+**Wireframe móvil: presentación, acciones principales y vista previa.**
+
+![Wireframe de la landing móvil: encabezado, propuesta de valor, acciones y vista previa](assets/cap6/wireframes/landing/landing-wireframe-mobile-hero.png)
+
+**Wireframe móvil: orden de las secciones en una columna.** [Fuente editable](assets/cap6/wireframes/landing/mobile-wireframe-source.html).
+
+![Wireframe de la landing móvil: problema, seguridad, gestión, ecosistema, planes y contacto](assets/cap6/wireframes/landing/landing-wireframe-mobile-content.png)
+
 ---
 
 ### 6.3.2. Landing Page Mock-up
@@ -7973,6 +7986,16 @@ Los wireframes muestran la estructura y disposición de los elementos en la land
 Los mock-ups de la versión Mobile Web Browser adaptan la interfaz de la landing page a pantallas de menor tamaño, manteniendo la identidad visual con los colores azul principal y cian. Los call-to-action redirigen a la aplicación web, para la toma de decisión de compra, y al sitio de descarga de la aplicación móvil, ya que el Manager del Local utiliza la app móvil para recibir y atender las alertas.
 
 Con la acentuación de los colores azul principal y cian, los mock-ups presentan una interfaz visualmente atractiva y profesional, destacando la información crítica y facilitando la navegación intuitiva para los usuarios. La disposición de los elementos asegura que los usuarios puedan acceder rápidamente a las funcionalidades clave de ElectroLink, mientras que el diseño responsivo garantiza una experiencia consistente en diferentes dispositivos.
+
+Las siguientes capturas documentan la versión móvil de la landing ejecutada localmente a partir del repositorio `project-landing-page` en un navegador de 390 px. Muestran el tratamiento visual de cada sección; cada imagen recoge la primera pantalla visible de esa sección y no sustituye la revisión interactiva del desplazamiento completo.
+
+| Inicio | Problema | Seguridad |
+| :---: | :---: | :---: |
+| ![Mock-up móvil del inicio de la landing](assets/cap6/mockups/landing/landing-mockup-mobile-hero.png) | ![Mock-up móvil del problema](assets/cap6/mockups/landing/landing-mockup-mobile-problem.png) | ![Mock-up móvil de seguridad del personal](assets/cap6/mockups/landing/landing-mockup-mobile-safety.png) |
+
+| Gestión | Ecosistema IoT | Planes | Contacto |
+| :---: | :---: | :---: | :---: |
+| ![Mock-up móvil de gestión](assets/cap6/mockups/landing/landing-mockup-mobile-management.png) | ![Mock-up móvil del ecosistema IoT](assets/cap6/mockups/landing/landing-mockup-mobile-ecosystem.png) | ![Mock-up móvil de planes](assets/cap6/mockups/landing/landing-mockup-mobile-pricing.png) | ![Mock-up móvil de contacto](assets/cap6/mockups/landing/landing-mockup-mobile-contact.png) |
 
 ---
 
@@ -8046,7 +8069,18 @@ Con la acentuación de los colores azul principal y cian, los mock-ups presentan
 
 ![Wireflow Web 1](assets/cap6/wireflow/web1.png)
 
-### 6.4.2. Applications Mock-ups
+### 6.4.3. Applications Mock-ups
+
+Los mock-ups materializan los recorridos definidos en la [arquitectura de información](#62-information-architecture) y los [lineamientos de estilo](#61-style-guidelines). En la aplicación móvil, el trabajador debe reconocer el estado de un equipo, reportar una anomalía y seguir la atención con el menor número de decisiones posible. En la aplicación web, el Manager necesita pasar del estado de sus locales a la alerta, el equipo y su historial sin perder el contexto de la sede seleccionada.
+
+| Criterio de diseño | Aplicación en los mock-ups | Evidencia que debe comprobarse en la validación |
+| :--- | :--- | :--- |
+| Jerarquía y retroalimentación | Las alertas y el estado del equipo preceden a métricas secundarias; cada acción debe mostrar su resultado y estado. | Que el usuario identifique una condición crítica y el siguiente paso sin interpretar datos técnicos. |
+| Consistencia y Design System | La paleta azul/cian, la tipografía Exo 2, los estados seguro/preventivo/peligro/offline y los componentes de navegación siguen los criterios de la sección 6.1. | Que el mismo estado conserve nombre, color y significado en móvil, web y reportes. |
+| Diseño inclusivo | Los estados deben acompañarse de texto e icono, sin depender solo del color; los controles deben tener rótulos legibles y las acciones críticas requieren confirmación. | Contraste, lectura y tamaño de objetivos táctiles en uso real; las evaluaciones heurísticas de la sección 7.3.3 identifican ajustes pendientes. |
+| Arquitectura de información | La navegación separa monitoreo, alertas, equipos, consumo, cumplimiento e historial; los filtros por local, equipo, estado y fecha se definen en la sección 6.2. | Que cada perfil encuentre su tarea principal y pueda volver al contexto del local o equipo. |
+
+Estos criterios describen la intención del diseño; las pantallas no constituyen por sí solas evidencia de accesibilidad o de eficacia. Las incidencias observadas en las entrevistas y la evaluación heurística se priorizan para la siguiente iteración.
 
 **Aplicación movil**</br>
 
@@ -8124,7 +8158,7 @@ Con la acentuación de los colores azul principal y cian, los mock-ups presentan
 
 ![Mock-ups Web 20](assets/cap6/mockups/web/web20.png)
 
-### 6.4.3. Applications User Flow Diagrams
+### 6.4.4. Applications User Flow Diagrams
 
 **Aplicación movil**</br>
 
@@ -8183,15 +8217,23 @@ Con la acentuación de los colores azul principal y cian, los mock-ups presentan
 
 ## 6.5. Applications Prototyping
 
-A continuación presentamos los prototipos de las aplicaciones tanto para web y móvil.
+Los prototipos convierten la estructura de la sección 6.2 en tareas navegables. Se adoptaron estos criterios de interacción: visibilidad permanente del local y del equipo consultado; acceso directo al estado y a las alertas desde el inicio; confirmación y retroalimentación tras reportar o atender una incidencia; y rutas de regreso al historial sin perder los filtros. En móvil se prioriza la secuencia estado → reporte → seguimiento para el trabajador; en web, local → alerta/equipo → detalle → historial o reporte para el Manager. Esta separación corresponde a las categorías y sistemas de búsqueda descritos en la arquitectura de información.
+
+Los videos enlazados a continuación muestran los recorridos de cada prototipo. Para que la evidencia sea legible en el informe exportado, cada video debe acompañarse de una captura de su reproducción, distinta de los mock-ups estáticos.
 
 Link de prototipo de aplicación móvil ElectroLink: <https://jovial-cucurucho-2764d3.netlify.app/>
 
 Video: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a816_upc_edu_pe/IQASdKwHS2TnRbgnA3iQDyj2AXXlLHQpoR2aqx-BEgVIXNM?e=igUJu1>
 
+**Captura del video de recorrido móvil:** se observa el semáforo de equipos con una alerta crítica, el umbral y las acciones de protocolo y reporte.
+
+![Captura del video del prototipo móvil en reproducción](assets/cap6/prototyping-mobile-video.png)
+
 Link de prototipo de aplicación web ElectroLink: <https://keen-otter-58a86e.netlify.app/>
 
 Video: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317450_upc_edu_pe/IQBREkHf5XFaS7AWKWnMD0iHAWcZC1BPTIVgN-dcoEu2QBE?e=CV6ndK>
+
+La captura del video web queda pendiente de incorporar: el enlace actual solicita inicio de sesión y no permite obtener una imagen verificable desde una sesión pública. El responsable del video debe exportar un fotograma o habilitar un enlace de lectura para completar esta evidencia.
 
 # Capítulo VII: Product Implementation, Validation & Deployment
 
@@ -8393,6 +8435,10 @@ En esta sección se detallan las convenciones de estilo y buenas prácticas que 
 ### 7.1.4. Software Deployment Configuration
 
 En esta sección se documenta el proceso de despliegue de la Landing Page y la Frontend Web Application utilizando GitHub y Vercel como plataforma de hosting. Por otra parte, se despliega el RESTful Web Services utilizando **Railway** como plataforma de infraestructura en la nube.
+
+El siguiente Deployment Diagram del modelo C4 ubica los componentes en los dispositivos del local, la capa Edge y la infraestructura cloud. Complementa los pasos de publicación: una aplicación desplegada no equivale por sí sola a la instalación del hardware o a la puesta en marcha de la pasarela local. El modelo y su justificación arquitectónica se explican en la [sección 4.3.3](#433-software-architecture-deployment-diagrams).
+
+![Deployment Diagram C4 de ElectroLink](assets-emergentes/ElectroLinkDeploymentDiagram.png)
 
 #### **Despliegue de la Landing Page**
 
@@ -8682,7 +8728,7 @@ En esta sección se presenta el conjunto de pruebas automatizadas del Sprint 1 p
 El estado actual de las pruebas es el siguiente:
 
 - **Pruebas unitarias:** proyecto xUnit `Electrolink.Backend.UnitTests` con 876 pruebas, que cubren las capas Application, ACL y Transform de los contextos acotados del backend.
-- **Pruebas de aceptación BDD:** archivos `.feature` en Gherkin, uno por historia de usuario (US01 a US42). Los archivos de pasos (steps) aún no están implementados en el repositorio, por lo que estos escenarios constituyen la especificación ejecutable que se completará en el siguiente sprint.
+- **Pruebas de aceptación BDD.** Los archivos `.feature` en Gherkin abarcan US01 a US42. La suite inicial tiene Steps de navegador para siete escenarios de la landing (US01–US07, etiqueta `@smoke`) en `project-acceptance-tests/steps/landing.cjs`. El 3 de diciembre de 2026 pasaron **7 escenarios y 42 Steps** en local. Para US02 se añadió a la landing un caso documentado por [SUNAFIL](https://www.gob.pe/institucion/sunafil/noticias/348010-operaciones-arcos-dorados-cumplio-con-cancelar-la-multa-impuesta-por-sunafil-a-consecuencia-del-accidente-mortal-de-dos-jovenes-trabajadores). Queda pendiente implementar los Steps de los demás escenarios.
 - **Pruebas de integración:** no se incluyen en este sprint. El frontend y la landing page no registran pruebas automatizadas en los commits del periodo.
 
 ##### Repositorios de control de versiones de Testing
@@ -8704,7 +8750,7 @@ Capturas de la ejecución de las pruebas unitarias del backend (`Electrolink.Bac
 
 ##### Pruebas de aceptación BDD
 
-Capturas de la ejecución de los escenarios de aceptación del repositorio `project-acceptance-tests`.
+Las capturas siguientes muestran los archivos de escenarios. La [salida de Cucumber de la nueva suite de landing](assets/cap7/sprint1/testing-suite-evidence/landing-smoke-results.txt) registra los resultados reales; las capturas originales por sí solas no representan una ejecución.
 
 \
 ![Repositorio de pruebas de aceptación BDD](assets/cap7/sprint1/testing-suite-evidence/acceptance-tests-screenshot-1.png)
@@ -8923,11 +8969,14 @@ Las preguntas se organizaron por pantalla y se formularon después de la demostr
 
 ### 7.3.2. Registro de Entrevistas
 
+**Cobertura de la validación registrada:** Trabajadores del Local: 3 entrevistas; Manager del Local: 1 entrevista. Para alcanzar el mínimo de 3 por segmento faltan **dos entrevistas adicionales a Managers**, cada una con su enlace, fecha, duración, distrito y análisis. Los distritos de las cuatro entrevistas existentes no constan en las fichas o evidencias revisadas; deben confirmarse con los participantes antes de incorporarlos. No se asigna un distrito por inferencia a partir del centro de trabajo o del enlace del video.
+
 
 **Segmento #1: Trabajadores del Local (Staff Operativo y de Limpieza)**
 
 - Entrevista: Mark Mori
 - Edad: 21 años
+- Distrito: no consignado; pendiente de confirmar con el entrevistado.
 - Link: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202114548_upc_edu_pe/IQDpNs0dpihrR7xyKRAaRUXTATFKoQJT5zoxgRltAtOiMVY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FOXVbY>
 - Inicia en: 0:10
 - Duración: 7:38
@@ -8949,6 +8998,7 @@ Las preguntas se organizaron por pantalla y se formularon después de la demostr
 
 - Entrevista: Anyelina Rivera
 - Edad: 21 años
+- Distrito: no consignado; pendiente de confirmar con la entrevistada.
 - Link: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202114548_upc_edu_pe/IQDM96DxEoKPSZoIHXILVy76AbFLf2wrL5TwJHn5A8mARR0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Yio0YJ>
 - Inicia en: 0:02
 - Duración: 10:48
@@ -8970,6 +9020,7 @@ Las preguntas se organizaron por pantalla y se formularon después de la demostr
 
 - Entrevista: Akemy Garcia
 - Edad: 19 años
+- Distrito: no consignado; pendiente de confirmar con la entrevistada.
 - Link: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202114548_upc_edu_pe/IQDM96DxEoKPSZoIHXILVy76AbFLf2wrL5TwJHn5A8mARR0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Yio0YJ>
 - Inicia: 0:08
 - Duración: 4:21
@@ -8993,6 +9044,7 @@ Las preguntas se organizaron por pantalla y se formularon después de la demostr
 
 * Entrevista: Juan Carrion
 * Edad: 30 años
+* Distrito: no consignado; pendiente de confirmar con el entrevistado.
 * Link: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317450_upc_edu_pe/IQBLfOuiYFAXQZPw9HL0O7cQATHkdi0Fhix2aBrRg8MbGAc?e=SCqzWo&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifSwicGxheWJhY2tPcHRpb25zIjp7InN0YXJ0VGltZUluU2Vjb25kcyI6MTIuOX19
 * Inicia en: 0:00
 * Duración: 5:18
@@ -9468,6 +9520,10 @@ El alcance de esta evaluación incluye la revisión de la usabilidad y la experi
 
 ## 7.4. Video About-the-Product
 
+**Duración:** 1 min 52 s en la versión publicada en YouTube. El video presenta el riesgo eléctrico y de continuidad operativa en cocinas de comida rápida, introduce ElectroLink como propuesta de monitoreo con sensores IoT y software, muestra el semáforo de seguridad para el trabajador y el dashboard de consumo, alertas, técnicos e informes para el Manager, y termina invitando a solicitar una demostración. Las cifras de ahorro y tiempo de respuesta mencionadas son objetivos de la propuesta; todavía requieren medición en un piloto.
+
+**Testimonio relacionado con el problema:** en la [entrevista a Juan Carrión](#732-registro-de-entrevistas), administrador de local, se recoge que una avería crítica en cocina o refrigeración puede causar pérdidas de ventas y paralizar la operación, y que encontrar un técnico disponible de inmediato y certificado es difícil. Esta es una **síntesis de la entrevista**, no una cita textual ni una intervención incluida en el video. Si el hito exige que el entrevistado aparezca o hable en el propio video, aún debe editarse el material audiovisual con su autorización.
+
 ![Captura de pantalla del video About-the-Product](assets/cap7/video-about-the-product.png)
 
 Link del video About-the-Product en OneDrive: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202114548_upc_edu_pe/IQCZZbvT-J-FSpPizhInd8O9AWAKa7EnJPTWXL8rHnijqy4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=52aVOA>
@@ -9478,29 +9534,22 @@ Link del video About-the-Product en YouTube: [https://youtu.be/WRk7asmM5is](http
 
 ## Conclusiones y recomendaciones
 
-- Las entrevistas evidencian que la operación actual en cocina es reactiva y sin visibilidad del estado eléctrico, por lo que el monitoreo continuo con señalización simple responde a un riesgo real para la seguridad del personal y la continuidad de la venta. Se recomienda ejecutar un piloto controlado en uno o dos locales para validar la precisión de los sensores en condiciones de calor, grasa y humedad antes de comprometer metas de ahorro o de reducción de incidentes.
+El [Problem Statement](#1221-lean-ux-problem-statements) identifica la supervisión reactiva, el riesgo para el personal y el costo de las fallas eléctricas. Las [assumptions](#1222-lean-ux-assumptions) proponen que el monitoreo por equipo, las alertas comprensibles y los reportes pueden mejorar esa situación. Las entrevistas de la sección 7.3 y los prototipos aportan evidencia de necesidad y usabilidad; **no prueban todavía** una reducción de accidentes, de consumo o de paradas operativas.
 
-- El análisis competitivo confirma que el valor diferencial de ElectroLink está en la prevención de accidentes y en la generación de evidencia para fiscalización, más que en la sola medición de consumo, lo cual da sustento a lo definido en historias, backlog y arquitectura. Se recomienda priorizar en la implementación las funciones de historial por equipo, facturación formal y reporte para fiscalización, pues son las que justifican el pago de la suscripción ante la gerencia regional.
+| Hipótesis y criterio de éxito definidos en 1.2.2.3 | Papel de la tecnología emergente y conclusión sustentada | Siguiente comprobación |
+| :--- | :--- | :--- |
+| **H1: prevención y seguridad.** Reducir 80 % las incidencias y aumentar 40 % los mantenimientos preventivos en seis meses. | Los sensores IoT propuestos permiten medir condiciones eléctricas por equipo; el procesamiento local/Edge y la señalización en tienda buscan mantener la alerta disponible incluso ante una pérdida de Internet. Las entrevistas respaldan la necesidad de una señal clara, pero el efecto en incidentes sigue sin medirse. | Piloto en uno o dos locales; registrar incidencias, falsos positivos, tiempo desde medición hasta alerta y órdenes preventivas frente a una línea base. |
+| **H2: eficiencia energética.** Reducir 12 % la factura en 70 % de los locales durante el primer trimestre. | La telemetría por equipo y la analítica web permiten identificar consumos anómalos y comparar periodos. El prototipo muestra el recorrido de consulta, pero no hay mediciones de ahorro atribuibles a ElectroLink. | Comparar consumo y facturación antes y después del piloto, controlando horario, equipos y volumen de operación. |
+| **H3: continuidad y adopción.** Reducir 50 % las paradas no programadas y alcanzar 85 % de renovación. | La combinación de alerta local y gestión remota pretende acortar la respuesta y conservar trazabilidad cuando la conectividad vuelve. La arquitectura C4 documenta esa separación; la disponibilidad real aún requiere prueba de campo. | Medir paradas, tiempo de respuesta y recuperación de telemetría en pruebas con y sin conexión; evaluar renovación cuando exista un periodo contractual real. |
+| **H4: evidencia para SST.** Lograr que 90 % de administradores descarguen y presenten reportes. | El historial y los reportes digitales pueden reunir eventos, fechas y equipos en una consulta auditable. Las entrevistas de validación muestran interés por estas funciones, pero no acreditan su uso en una fiscalización. | Verificar integridad de los reportes con un especialista SST y medir descargas y uso efectivo en inspecciones. |
 
-- El diseño estratégico logrado en la entrega TB1, con arquitectura de monolito modular, ingesta IoT y alertas tempranas, deja una base viable y escalable para avanzar hacia la implementación sin necesidad de un rediseño mayor. Se recomienda incorporar desde el inicio el almacenamiento local y la sincronización posterior de telemetría, para mantener la alerta local activa aun con pérdida de conectividad y evitar vacíos de información.
+El procesamiento cercano a los sensores tiene sustento técnico en el modelo de computación distribuida para IoT de [NIST SP 500-325](https://csrc.nist.gov/pubs/sp/500/325/final), que describe los problemas de latencia de una arquitectura exclusivamente cloud y el análisis próximo al origen de los datos. En ElectroLink esto justifica diseñar una respuesta local para alertas críticas; **no demuestra que el prototipo actual alcance el límite de tres segundos** planteado en los atributos de calidad. Esa meta, la confiabilidad de los sensores en calor, grasa y humedad y la recuperación de datos deben verificarse con instrumentación real.
 
-- El trabajo colaborativo con reparto por capítulos, ramas por avance y revisión cruzada permitió articular hallazgos de campo con decisiones técnicas, manteniendo coherencia entre problemática, requerimientos y propuesta arquitectónica. Se recomienda definir umbrales, roles y protocolos de apagado seguro junto a un especialista eléctrico, para evitar falsas alarmas y asegurar un uso correcto por parte de personal operativo sin formación técnica.
-
-- La experiencia consolidada en esta entrega acredita que la seguridad en entornos de alta exigencia se alcanza cuando la tecnología se comprende como resguardo de la vida y continuidad del servicio, no como mero instrumento de medición. Se recomienda perseverar en la validación en campo con personal operativo y de gestión, a fin de afianzar la confianza y la adopción sostenida.
-
-- El progreso alcanzado revela una correspondencia sólida entre la voz de los usuarios, la propuesta de valor y los artefactos elaborados, lo cual otorga legitimidad a lo avanzado y orienta con sensatez las decisiones venideras. Se recomienda mantener dicha coherencia mediante revisión colegiada permanente y evidencia verificable en cada avance.
-
-- La dinámica colaborativa exhibe una madurez comunicativa encomiable, sustentada en el reparto equitativo, la revisión cruzada y la presentación transparente de resultados ante audiencias diversas. Se recomienda perpetuar este rigor deliberativo y documentar con esmero cada aporte individual a fin de preservar la memoria del quehacer colectivo.
-
-- La proyección de la solución hacia su materialización exige prudencia, gradualidad y sentido ético, con atención prioritaria a la fiabilidad, la claridad de uso y el respeto por la integridad del personal. Se recomienda avanzar mediante pilotos acotados, aprendizaje continuo y ajuste sensible a lo observado en la realidad operativa.
-
-- El diseño de la experiencia de uso evidencia que la interfaz debe adaptarse a cada perfil, ofreciendo flujos simples y orientados a la acción inmediata para el personal operativo y vistas consolidadas para la gestión, lo cual facilita la adopción y reduce la fricción. Se recomienda validar los prototipos con usuarios reales antes de la implementación definitiva, ajustando la navegación y la terminología a las rutinas de cada perfil.
-
-- La implementación del primer sprint demuestra que es viable construir de forma incremental la solución, integrando frontend, servicios backend y despliegue, y que la evidencia de desarrollo, pruebas y despliegue aporta trazabilidad al trabajo del equipo. Se recomienda mantener la cadencia de sprints con revisiones cruzadas y documentación de evidencias, para asegurar la calidad y la continuidad del producto.
-
-- La validación con usuarios mediante entrevistas heurísticas confirma que los flujos propuestos responden a las necesidades de reporte, seguimiento y consulta de estado, aunque también revela oportunidades de mejora en claridad y accesibilidad. Se recomienda incorporar las observaciones de usabilidad de forma priorizada en los siguientes incrementos, con especial atención a la legibilidad de las alertas y a la simplicidad de los reportes.
+Las entrevistas de validación ya realizadas orientan las mejoras de navegación, terminología, contraste y legibilidad registradas en la sección 7.3.3. La siguiente iteración debe corregir esos hallazgos y volver a probar las tareas afectadas; no corresponde presentar la validación inicial como trabajo aún no iniciado. Antes de ampliar el despliegue, el equipo debe revisar umbrales y protocolo de apagado con un especialista eléctrico y documentar los resultados del piloto frente a los criterios de éxito anteriores.
 
 ## Video About-the-Team
+
+La publicación de la primera versión está pendiente. El guion contempla presentar el problema que aborda ElectroLink, identificar a cada integrante por nombre, apellidos y carrera, y describir sus contribuciones al proyecto. La [lámina del equipo](#lámina-del-equipo-para-el-final-project-keynote) reúne los datos confirmados para la grabación. Cuando se publique, se incorporarán el enlace, la duración y una captura del reproductor.
 
 # Bibliografía
 
@@ -9516,6 +9565,8 @@ Ley 29783. (2011). *Ley de seguridad y salud en el trabajo*. Congreso de la Rep�
 
 MachineQ. (s. f.). *Foodservice: IoT-enabled power monitoring*. https://www.machineq.com/foodservices-solutions/power-monitoring
 
+National Institute of Standards and Technology. (2018). *Fog Computing Conceptual Model* (NIST SP 500-325). https://doi.org/10.6028/NIST.SP.500-325
+
 Organismo Supervisor de la Inversión en Energía y Minería. (s. f.). *Organismo Supervisor de la Inversión en Energía y Minería*. Recuperado el 20 de septiembre de 2026, de https://www.osinergmin.gob.pe/SitePages/default.aspx
 
 Powerhouse Dynamics. (s. f.). *Open Kitchen: Optimize operations for multi-site food service and retail facilities*. https://powerhousedynamics.com/
@@ -9527,6 +9578,16 @@ Superintendencia Nacional de Fiscalización Laboral. (2024, 2 de junio). *Más d
 Tamayo, J., Vásquez, A., & García, R. (2013, febrero). *La protección del consumidor en el sector eléctrico peruano: una perspectiva preventiva* (Documento de Trabajo N.º 26). Organismo Supervisor de la Inversión en Energía y Minería. https://revistas.indecopi.gob.pe/index.php/rcpi/article/view/106
 
 # Anexos
+
+## Lámina del equipo para el Final Project Keynote
+
+La lámina incluye el nombre y los apellidos de cada integrante junto con su carrera, Ingeniería de Software. Se puede insertar como imagen vectorial en la presentación del trabajo final.
+
+![Lámina del equipo HampCoders con los cinco integrantes y sus carreras](assets/general/final-project-keynote-equipo.svg)
+
+## Términos y Condiciones y Política de Privacidad
+
+Se incorporan los [Términos y Condiciones](docs/legal/TERMINOS-Y-CONDICIONES.md) y la [Política de Privacidad](docs/legal/POLITICA-DE-PRIVACIDAD.md) como **propuestas documentadas para el producto**. Los términos delimitan cuentas, uso seguro de alertas, disponibilidad y alcance contractual. La política describe categorías de datos, finalidades, destinatarios y derechos de las personas conforme a la Ley N.º 29733 y su reglamento vigente. Ambos textos identifican los datos legales y operativos que el equipo debe confirmar antes de publicarlos; su inclusión en el informe no equivale a que ya estén visibles en la landing o las aplicaciones.
 
 - Link del la organización del equipo: [https://github.com/Hampcoders-Emergentes](https://github.com/Hampcoders-Emergentes)
 

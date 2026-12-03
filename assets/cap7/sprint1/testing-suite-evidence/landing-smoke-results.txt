@@ -1,0 +1,12 @@
+
+> test:landing:smoke
+> cucumber-js "US*.feature" --tags @smoke --require steps/landing.cjs
+
+(node:21672) ExperimentalWarning: glob is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+............................................
+
+2 hooks (2 passed)
+7 scenarios (7 passed)
+42 steps (42 passed)
+0m 9.108s (0m 9.070s executing your code)

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title">
+  <title id="title">Equipo ElectroLink de HampCoders</title>
+  <rect width="1280" height="720" fill="#0B2239"/>
+  <g font-family="Arial, sans-serif">
+    <text x="88" y="94" fill="#71DEF2" font-size="26" font-weight="bold">ELECTROLINK / HAMPCODERS</text>
+    <text x="88" y="172" fill="#FFFFFF" font-size="68" font-weight="bold">Nuestro equipo</text>
+    <path d="M88 208H1192" stroke="#34526C"/>
+    <text x="88" y="256" fill="#FFFFFF" font-size="28" font-weight="bold">Cesar Augusto Arostegui Alzamora</text>
+    <text x="760" y="256" fill="#B9D7E8" font-size="25">Ingeniería de Software</text>
+    <path d="M88 286H1192" stroke="#34526C"/>
+    <text x="88" y="334" fill="#FFFFFF" font-size="28" font-weight="bold">Vanessa May Lang Choy Robles</text>
+    <text x="760" y="334" fill="#B9D7E8" font-size="25">Ingeniería de Software</text>
+    <path d="M88 364H1192" stroke="#34526C"/>
+    <text x="88" y="412" fill="#FFFFFF" font-size="28" font-weight="bold">Natalia Ximena Valverde Portuguez</text>
+    <text x="760" y="412" fill="#B9D7E8" font-size="25">Ingeniería de Software</text>
+    <path d="M88 442H1192" stroke="#34526C"/>
+    <text x="88" y="490" fill="#FFFFFF" font-size="28" font-weight="bold">Leandro Saul Contreras López</text>
+    <text x="760" y="490" fill="#B9D7E8" font-size="25">Ingeniería de Software</text>
+    <path d="M88 520H1192" stroke="#34526C"/>
+    <text x="88" y="568" fill="#FFFFFF" font-size="28" font-weight="bold">Ivo Marcelo Machado Bracamonte</text>
+    <text x="760" y="568" fill="#B9D7E8" font-size="25">Ingeniería de Software</text>
+    <text x="88" y="650" fill="#B9D7E8" font-size="20">Universidad Peruana de Ciencias Aplicadas · Trabajo Final · Diciembre 2026</text>
+  </g>
+</svg>
