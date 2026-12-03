@@ -8829,6 +8829,287 @@ En esta sección se presentan los analíticos de colaboración del equipo de des
 
 
 ---
+## 7.2.2. Sprint 2
+
+En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo para el **Sprint 2** de **ElectroLink**, centrado principalmente en el desarrollo de la aplicación ya funcional tanto en la aplicación móvil (`project-mobile-app`) como en la aplicación web (`project-frontend-web`), abarcando flujos operativos en tienda, telemetría, alertas, notificaciones, sincronización/despliegue y documentación técnica.
+
+---
+
+### 7.2.2.1. Sprint Planning 2
+
+En esta sección se especifican los aspectos principales de la reunión de planificación del **Sprint 2**, iniciando con una introducción y presentando a continuación el cuadro resumen correspondiente.
+
+| Campo | Detalle |
+| :--- | :--- |
+| **Sprint #** | Sprint 2 |
+| **Sprint Planning Background** | |
+| **Date** | `2026-11-16` |
+| **Time** | `07:00 PM` |
+| **Location** | `Virtual` |
+| **Prepared By** | `Arostegui Alzamora, César Augusto` |
+| **Attendees (to planning meeting)** | Arostegui Alzamora, Cesar Augusto / Choy Robles, Vanessa May Lang / Valverde Portuguez, Natalia Ximena / Contreras López, Leandro Saul / Machado Bracamonte, Ivo Marcelo |
+| **Sprint 1 Review Summary** | `Se validaron los avances incrementales del Sprint 1 en el producto de software (landing/acceso inicial, autenticación y bases del monitoreo eléctrico y alertas). Los miembros del equipo destacaron la integración inicial entre componentes y la claridad de los flujos core, mientras que el Product Owner solicitó reforzar la trazabilidad de estados críticos, la precisión en los reportes y la consistencia visual en las vistas operativas.` |
+| **Sprint 1 Retrospective Summary** | `El equipo valoró positivamente la coordinación continua, la división de tareas por módulos y el uso de prácticas ágiles para destrabar incidencias técnicas. Como oportunidades de mejora, se identificó la necesidad de afinar la estimación de historias con mayor complejidad técnica/analítica, estandarizar criterios de aceptación antes del desarrollo y mantener actualizada la documentación de avance durante el sprint.` |
+| **Sprint Goal & User Stories** | |
+| **Sprint 2 Goal** | Consolidar la aplicación funcional de ElectroLink en sus componentes móvil y web, cubriendo los flujos operativos de seguridad y emergencia en tienda, la supervisión de la red eléctrica y conectividad de sensores, la gestión de alertas y notificaciones, el diseño espacial y turnos del local, y la trazabilidad/reportes de cumplimiento. Métrica de cumplimiento: 100 % de las historias de usuario y work-items planificados completados y verificados al cierre del sprint. |
+| **Sprint 2 Velocity** | `Por definir según la velocidad real consolidada del Sprint 1 y la capacidad neta del equipo para el Sprint 2 (la tabla del Product Backlog del documento registra 162 Story Points en total entre las 48 historias priorizadas).` |
+| **Sum of Story Points** | `Por completar con la selección exacta de historias asignadas al Sprint 2 en el tablero del sprint (el backlog total priorizado suma 162 Story Points across 48 historias).` |
+
+---
+
+### 7.2.2.2. Sprint Backlog 2
+
+El objetivo principal del **Sprint 2** es consolidar la aplicación funcional de **ElectroLink**, conectando los flujos operativos de seguridad y emergencia en tienda, la supervisión de la red eléctrica y conectividad de sensores, la gestión de alertas y notificaciones, el diseño espacial y turnos del local, y la trazabilidad/reportes de cumplimiento.
+
+| Sprint # | User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Hours) | Assigned To | Status (To-do / In-Process / To-Review / Done) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| Sprint 2 | US09 | Reporte operativo de anomalía en equipo | T2-01 | Flujo de reporte de anomalías con soporte de fotografía | Permitir reportar anomalías percibidas en equipos con identificación de equipo, manejo de foto y respaldo ante pérdida de conexión o reporte duplicado. | `[8h]` | `Todos` | Done |
+| Sprint 2 | US11 | Confirmación de condición segura para limpieza | T2-02 | Verificación y confirmación de condición segura de área/limpieza | Validar estado seguro del área/circuito para limpieza o mostrar aviso de no limpieza / sin verificación cuando corresponda. | `[8h]` | `Todos` | Done |
+| Sprint 2 | US12 | Consulta de protocolo de apagado seguro | T2-03 | Consulta y visualización de protocolo de apagado seguro | Exponer y mostrar los pasos de apagado seguro por equipo o guía de emergencia operativa, incluyendo respaldo local. | `[8h]` | `Todos` | Done |
+| Sprint 2 | US42 | Activación de pausa temporal de interacción del panel | T2-04 | Control de pausa temporal de interacción del panel | Permitir pausar temporalmente la interacción del panel durante el aseo manteniendo la señal de riesgo e interrumpiendo ante fuga crítica. | `[4h]` | `Todos` | Done |
+| Sprint 2 | US16 | Consulta de estado de la red eléctrica del local | T2-05 | Consulta y visualización de estado de red y telemetría | Consultar y mostrar el estado técnico de la red eléctrica, lecturas en vivo e historial con ventanas temporales y aviso sin conexión. | `[20h]` | `Todos` | Done |
+| Sprint 2 | US17 | Recepción de alertas automáticas de emergencia | T2-06 | Emisión, panel de emergencia y recepción de alertas críticas | Gestionar alertas automáticas ante condiciones críticas, panel de emergencia con mantener-para-alertar/llamada y respaldo por canal alternativo. | `[12h]` | `Todos` | Done |
+| Sprint 2 | US18 | Definición de límites de temperatura y amperaje por equipo | T2-07 | Configuración y validación de umbrales por equipo | Definir y validar límites de temperatura y amperaje por equipo para adaptar la evaluación de alertas y mostrar valores por defecto si faltan. | `[12h]` | `Todos` | Done |
+| Sprint 2 | US21 | Consulta de estado de conexión de sensores | T2-08 | Monitoreo de conectividad de sensores y dispositivos | Consultar el estado de conexión de cada sensor/dispositivo, última señal y aviso ante desconexión o pérdida de conexión. | `[8h]` | `Todos` | Done |
+| Sprint 2 | US35 | Registro de cuentas para trabajadores | T2-09 | Onboarding de trabajadores y acceso mediante código QR | Soportar registro/incorporación de trabajadores, acceso e onboarding mediante código QR y validación de datos/duplicidad. | `[12h]` | `Todos` | Done |
+| Sprint 2 | US36 | Selección de canales de notificación preferidos | T2-10 | Configuración y disponibilidad de canales de notificación | Permitir gestionar canales de notificación, orden de entrega/respaldo y verificación de disponibilidad de canales/rutas. | `[8h]` | `Todos` | Done |
+| Sprint 2 | US39 | Ordenamiento de equipos según distribución de cocina | T2-11 | Plano del local en modos en vivo y edición | Permitir organizar y visualizar la distribución espacial de equipos del local y su estado en modos en vivo y edición. | `[20h]` | `Todos` | Done |
+| Sprint 2 | US30 | Descarga de reporte de seguridad para fiscalización | T2-12 | Generación y descarga de reporte de seguridad para fiscalización | Consolidar eventos de seguridad del periodo y habilitar la descarga del reporte formal para inspección, manejando periodos sin datos o fallos. | `[20h]` | `Todos` | Done |
+| Sprint 2 | TS02 | Distribución de alertas en el módulo Alert Management | T2-13 | Distribución de alertas por severidad y destino en API | Clasificar eventos por severidad y dirigir alertas a destinos definidos con manejo de severidad sin clasificar o destino no disponible. | `[20h]` | `Todos` | Done |
+| Sprint 2 | TS03 | Sincronización del panel tras pérdida de conexión en el módulo Electrical Monitoring | T2-14 | Sincronización y retención de eventos tras pérdida de red | Recuperar y sincronizar mediciones/eventos retenidos tras interrupción de conexión conservando marca temporal y controlando límites locales. | `[32h]` | `Todos` | Done |
+| Sprint 2 | TS06 | Envío de notificaciones mediante proveedor externo desde el módulo Notifications | T2-15 | Integración de envío de notificaciones con proveedor externo | Despachar notificaciones críticas mediante proveedor externo/canales alternativos con registro de entrega, reintento o aviso de destino faltante. | `[12h]` | `Todos` | Done |
+
+---
+
+### 7.2.2.3. Development Evidence for Sprint Review
+
+Durante el **Sprint 2**, los avances de implementación se concentraron en la aplicación móvil en Flutter (`Hampcoders-Emergentes/project-mobile-app`, rama `main`) y en la aplicación web en Angular (`Hampcoders-Emergentes/project-frontend-web`, rama `master`), construyendo la navegación operativa, el monitoreo/telemetría, el manejo de alertas y notificaciones, el soporte de turnos/invitaciones QR y la integración con servicios/notificaciones.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `4f789a9` | first commit | `[Commit inicial del repositorio móvil]` | `13/11/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `bc88fce` | Implement ElectroLink worker mobile flow | `[Implementación del flujo móvil para trabajador en ElectroLink]` | `30/11/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `a04bac2` | Add worker emergency guide and kitchen card imagery | `[Incorporación de guía de emergencia para trabajador e imágenes de tarjetas de cocina]` | `30/11/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `6fe2eda` | Redesign ElectroLink worker mobile experience | `[Rediseño de la experiencia móvil del trabajador en ElectroLink]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `dee81a2` | docs: Enhance anomaly report functionality and integrate photo handling | `[Mejora del reporte de anomalías e integración de manejo de fotografías]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `b0f7b6e` | Add worker QR onboarding and fix Flutter Web startup | `[Incorporación de onboarding QR para trabajadores y corrección de inicio en Flutter Web]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `9814b5a` | feat: redesign worker sign-in and onboarding | `[Rediseño del inicio de sesión y onboarding del trabajador]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `15edec7` | feat: integrate telemetry and staff and worker navigation | `[Integración de telemetría y navegación para roles staff y worker]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `3767621` | feat: mobile-first navigation and ergonomics refactor | `[Refactorización de navegación mobile-first y ergonomía]` | `03/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `8bc7e80` | feat: complete mobile-first nav refactor (5 destinations, Limpieza in Más) | `[Completado de navegación mobile-first con 5 destinos y Limpieza en Más]` | `03/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `cce5d24` | feat: restore floating glass pill navigation in MobileNavBar | `[Restauración de barra de navegación flotante estilo glass pill en MobileNavBar]` | `03/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `4214ee5` | feat(worker): add emergency panel with hold-to-alert and call buttons | `[Panel de emergencia para trabajador con mantener-para-alertar y botones de llamada]` | `03/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `4214ee5` | refactor(nav): show icon-only items in the worker bottom bar | `[Ajuste de barra inferior del trabajador para mostrar únicamente íconos]` | `03/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `26243f3` | style: apply dart format across codebase | `[Aplicación de formato estándar de Dart en el código base]` | `03/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `a5daefb` | feat(stores): tabulate devices and workers and clarify setup forms | `[Tabulación de dispositivos y trabajadores y mejora de formularios de configuración]` | `30/11/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `1711627` | feat(i18n): add translations for audit, compliance, notifications and floor plan | `[Soporte de internacionalización para auditoría, cumplimiento, notificaciones y plano]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `9424331` | feat(stores): add safety status, layout polling and editor draft | `[Estado de seguridad, polling de layout y borrador de editor en locales]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `0594610` | feat(stores): redesign floor plan with live and edit modes | `[Rediseño del plano del local con modos en vivo y edición]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `6d9e5f6` | Merge pull request #1 from Hampcoders-Emergentes/develop | `[Fusión del pull request #1 desde la rama develop]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `44e3c83` | feat: add worker invite functionality with QR code generation | `[Funcionalidad de invitación de trabajadores con generación de código QR]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `8c906f7` | feat(shifts): add QR code scanning functionality for worker invites | `[Escaneo de código QR en turnos para invitaciones de trabajadores]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `b58d085` | feat(notifications): expose the owner's delivery order as a port | `[Exposición del orden de entrega del propietario como puerto de notificaciones]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `ef90d07` | feat(notifications): show always-on alerts, fallback order and readiness | `[Visualización de alertas siempre activas, orden de respaldo y disponibilidad]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `63c4da6` | feat(notifications): add provider-aware readiness and route test button | `[Verificación de disponibilidad por proveedor y botón de prueba de rutas]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `f7903af` | feat(alerts): add archive and restore functionality for resolved alerts | `[Archivo y restauración de alertas resueltas]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `a87546c` | feat(stores): add fast-food kitchen template and equipment suggestions | `[Plantilla de cocina de comida rápida y sugerencias de equipos]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `32c7928` | refactor(components): Update angular components to have.html, .css and | `[Refactorización de componentes Angular a estructura .html, .css y .ts]` | `01/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `4d720c6` | feat(monitoring): add historical telemetry dashboard with presets and chart | `[Dashboard de telemetría histórica con presets y gráfico]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `cc34a6e` | fix(stores): wipe revealed device key on expiry, dismiss and leave | `[Limpieza de clave de dispositivo revelada al expirar, cerrar o salir]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `42529da` | feat(stores): let managers view a device key again | `[Visualización de clave de dispositivo nuevamente por parte de managers]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `97d5af6` | feat(shared): add adaptive polling for realtime-backed sections | `[Polling adaptativo para secciones respaldadas en tiempo real]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `2e33b7d` | feat(monitoring): stream live readings and alerts into equipment history | `[Transmisión en vivo de lecturas y alertas hacia el historial de equipos]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `18da1fc` | fix(monitoring): draw the history chart at real pixel size | `[Renderizado del gráfico de historial a tamaño real de píxeles]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `02e82ea` | feat(stores): add shift presets, overlap warning and calendar helpers | `[Presets de turnos, advertencia de solapamiento y utilidades de calendario]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `d97c1aa` | feat(stores): add day timeline and month calendar to the shift roster | `[Línea de tiempo diaria y calendario mensual en la programación de turnos]` | `02/12/2026` |
+| `Hampcoders-Emergentes/project-frontend-web` | `master` | `152ad1a` | feat(monitoring): add 15 min and 1 h history windows with sparse-data zoom | `[Ventanas de historial de 15 min y 1 h con zoom para datos dispersos]` | `02/12/2026`
+
+---
+
+### 7.2.2.4. Testing Suite Evidence for Sprint Review
+
+En esta sección se detallan las pruebas automatizadas ejecutadas en el **Sprint 2** (pruebas de widgets/UI en Flutter, pruebas de servicios/componentes y escenarios BDD en Gherkin/Steps para validar los flujos de operación, monitoreo, alertas y notificaciones).
+
+
+#### Relación de Tests Diseñados
+* **Pruebas de UI / Widgets (`project-mobile-app`):** Pruebas de widgets para validar la interfaz actual del trabajador (`test: update widget tests to match current worker UI`) y la cobertura del panel de emergencia y la navegación con íconos en la barra inferior del trabajador (`test(worker): cover emergency panel and icon-only navigation`).
+* **Unit Tests / Integration Tests:** `[Indicar clases, servicios o componentes probados en backend/web/móvil y comportamientos verificados]`.
+
+#### Integration Tests / Acceptance Tests (BDD — Gherkin y Steps)
+```gherkin
+Feature: Operación móvil, monitoreo en vivo y gestión de alertas en ElectroLink
+  Como colaborador o administrador del local
+  Quiero operar desde la aplicación móvil y el panel web con monitoreo, alertas y notificaciones
+  Para responder con rapidez y mantener la continuidad del local
+
+  Scenario: Activación de alerta desde el panel de emergencia del trabajador
+    Given el trabajador se encuentra autenticado en la aplicación móvil de ElectroLink
+    And accede al panel de emergencia en su vista operativa
+    When activa la alerta mediante el control de emergencia o realiza una llamada de soporte
+    Then el sistema registra o dispara la acción de emergencia correspondiente
+    And muestra la confirmación visual al usuario
+
+  Scenario: Monitoreo de telemetría histórica y alertas en tiempo real
+    Given existen lecturas y eventos registrados para los equipos del local
+    When el usuario consulta el monitoreo o selecciona una ventana de historial (15 min o 1 h)
+    Then el sistema actualiza las lecturas y alertas mostradas en la interfaz
+
+En esta sección se detallan las pruebas automatizadas ejecutadas en el **Sprint 2** (pruebas de widgets/UI en Flutter, pruebas de servicios/componentes y escenarios BDD en Gherkin/Steps para validar los flujos de operación, monitoreo, alertas y notificaciones).
+
+* **Testing Repository URL:** `[https://github.com/Hampcoders-Emergentes/project-acceptance-tests.git]`
+
+#### Relación de Tests Diseñados
+* **Pruebas de UI / Widgets (`project-mobile-app`):** Pruebas de widgets para validar la interfaz actual del trabajador (`test: update widget tests to match current worker UI`) y la cobertura del panel de emergencia y la navegación con íconos en la barra inferior del trabajador (`test(worker): cover emergency panel and icon-only navigation`).
+* **Unit Tests / Integration Tests:** `[Indicar clases, servicios o componentes probados en backend/web/móvil y comportamientos verificados]`.
+
+#### Integration Tests / Acceptance Tests (BDD — Gherkin y Steps)
+```gherkin
+Feature: Operación móvil, monitoreo en vivo y gestión de alertas en ElectroLink
+  Como colaborador o administrador del local
+  Quiero operar desde la aplicación móvil y el panel web con monitoreo, alertas y notificaciones
+  Para responder con rapidez y mantener la continuidad del local
+
+  Scenario: Activación de alerta desde el panel de emergencia del trabajador
+    Given el trabajador se encuentra autenticado en la aplicación móvil de ElectroLink
+    And accede al panel de emergencia en su vista operativa
+    When activa la alerta mediante el control de emergencia o realiza una llamada de soporte
+    Then el sistema registra o dispara la acción de emergencia correspondiente
+    And muestra la confirmación visual al usuario
+
+  Scenario: Monitoreo de telemetría histórica y alertas en tiempo real
+    Given existen lecturas y eventos registrados para los equipos del local
+    When el usuario consulta el monitoreo o selecciona una ventana de historial (15 min o 1 h)
+    Then el sistema actualiza las lecturas y alertas mostradas en la interfaz
+```
+
+#### Commits de Testing del Sprint 2
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `b889ee2` | test: update widget tests to match current worker UI | `[Actualización de pruebas de widgets para reflejar la interfaz vigente del trabajador]` | `03/12/2026` |
+| `Hampcoders-Emergentes/project-mobile-app` | `main` | `5b8a437` | test(worker): cover emergency panel and icon-only navigation | `[Cobertura de pruebas para el panel de emergencia y la barra de navegación con íconos]` | `03/12/2026`
+
+---
+
+### 7.2.2.5. Execution Evidence for Sprint Review
+
+Durante el **Sprint 2** se alcanzó un estado funcional en los flujos principales de la aplicación móvil y web: inicio de sesión y onboarding por QR, navegación para roles de trabajador y staff, panel de emergencia con mantener-para-alertar y llamada, reporte de anomalías con fotografía, flujo de limpieza (`KL-20`), visualización de telemetría en vivo e histórica, plano del local, gestión de turnos/QR y configuración/prueba de canales de notificación.
+
+* **Video Demonstration URL:** `[Enlace al video que ilustra y explica la visualización y navegación logrados en el Sprint 2]`
+* **Screenshots de vistas implementadas:**
+  * `[Insertar captura de inicio de sesión / onboarding QR y navegación móvil del trabajador/staff]`
+  * `[Insertar captura del panel de emergencia, guía de emergencia, reporte de anomalías con foto y limpieza]`
+  * `[Insertar captura del dashboard web de monitoreo/telemetría en vivo e histórica y plano del local]`
+  * `[Insertar captura de alertas, notificaciones, turnos/roster e invitaciones por QR]`
+
+
+#### 7.2.1.5. Execution Evidence for Sprint Review
+
+Durante el Sprint 1 el equipo entregó una primera versión demostrable de tres frentes de ElectroLink: la landing page, la aplicación web del Manager del Local y el backend. La aplicación web permite iniciar sesión, consultar el dashboard de monitoreo del local, revisar alertas, consumo energético, cumplimiento SST y la bitácora de auditoría, y la landing page presenta la propuesta de valor y dirige a la aplicación web.
+
+Acceso a la aplicación web desplegada:
+
+- **URL de la aplicación web:** [https://project-frontend-web-gamma.vercel.app/](https://project-frontend-web-gamma.vercel.app/)
+- **URL de la landing page:** [https://project-landing-page-btvxs9m9l-legendnts-projects.vercel.app](https://project-landing-page-btvxs9m9l-legendnts-projects.vercel.app)
+
+**Capturas de las principales vistas implementadas**
+
+![Captura 1: Landing page (vista principal)](assets/cap7/sprint1/execution-evidence/landing-page.png)
+
+![Captura 2: Landing page (sección Community)](assets/cap7/sprint1/execution-evidence/landing-community.png)
+
+![Captura 3: Inicio de sesión en la aplicación web](assets/cap7/sprint1/execution-evidence/web-login.png)
+
+![Captura 4: Dashboard de monitoreo del local](assets/cap7/sprint1/execution-evidence/web-dashboard.png)
+
+![Captura 5: Detalle de equipos y conectividad de sensores](assets/cap7/sprint1/execution-evidence/web-equipment-detail.png)
+
+![Captura 6: Alertas en tiempo real](assets/cap7/sprint1/execution-evidence/web-alerts.png)
+
+![Captura 7: Consumo energético por equipo](assets/cap7/sprint1/execution-evidence/web-energy.png)
+
+![Captura 8: Cumplimiento SST (checklist, certificados y puntaje)](assets/cap7/sprint1/execution-evidence/web-compliance.png)
+
+![Captura 9: Bitácora de auditoría con filtros](assets/cap7/sprint1/execution-evidence/web-audit-log.png)
+
+**Video de demostración**: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202114548_upc_edu_pe/IQCVTxSy3QwyT6rULfyloh23AeC2VBWMO70tcxfV6sF3SM8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vHKlVB>
+---
+
+### 7.2.2.6. Services Documentation Evidence for Sprint Review
+
+Durante el **Sprint 2** se actualizaron y ampliaron las especificaciones de API, integración frontend, eventos en tiempo real (SignalR), canales de notificación/alertas/n8n, esquemas de limpieza (`KL-20`), telemetría y claves de dispositivo.
+
+* **Web Services / App Repository URL:** `https://github.com/Hampcoders-Emergentes/project-mobile-app` / `https://github.com/Hampcoders-Emergentes/project-frontend-web`
+* **Deployed / Local Documentation URL:** `[Enlace a documentación desplegada o local / OpenAPI]`
+* **Documentation Commit Ids:** `b65358d`, `2b48ec9`, `a992e0d`, `0eeb6f5`, `255e11f`, `63e91f5`, `3c7f8a1`, `8168646`, `ea3b131`, `54c57df`
+
+| Historia / Tarea | Acción implementada | Verbo HTTP | Endpoint | Parámetros principales |
+| :---: | :--- | :---: | :--- | :--- |
+| US07 / T03 | Registrar solicitud de demostración | POST | `/api/v1/contact-requests` | Cuerpo JSON con los datos de contacto |
+| US07 / T03 | Consultar solicitudes de demostración (administración) | GET | `/api/v1/contact-requests` | `page`, `pageSize`, `status` |
+| US07 / T03 | Consultar recibo de una solicitud por id | GET | `/api/v1/contact-requests/{requestId}` | `requestId` (ruta) |
+| US37 / T05 | Iniciar sesión | POST | `/api/v1/auth/sign-in` | Cuerpo JSON con credenciales |
+| US37 / T05 | Registrar cuenta | POST | `/api/v1/auth/sign-up` | Cuerpo JSON con datos de registro |
+| US37 / T05 | Renovar sesión con refresh token | POST | `/api/v1/auth/refresh` | Refresh token |
+| US37 / T06 | Refrescar claims de autorización | POST | `/api/v1/auth/refresh-claims` | Token de sesión vigente |
+| US38 / T07 | Solicitar restablecimiento de contraseña | POST | `/api/v1/auth/forgot-password` | Cuerpo JSON con correo |
+| US38 / T07 | Restablecer contraseña con token | POST | `/api/v1/auth/reset-password` | Token de un solo uso y nueva contraseña |
+| US16, US18 / T09 | Obtener resumen del dashboard de monitoreo | GET | `/api/v1/stores/{storeId}/dashboard-summary` | `storeId` (ruta) |
+
+Para cada acción se detalla el verbo, la sintaxis de la llamada, los parámetros, un ejemplo con datos de muestra y la explicación del response. Estos detalles se completan con la documentación de Scalar.
+
+![Acción: Registrar solicitud de demostración (POST /api/v1/contact-requests)](assets/cap7/sprint1/services-documentation-evidence/post-contact-requests.png)
+
+![Acción: Consultar solicitudes de demostración (GET /api/v1/contact-requests)](assets/cap7/sprint1/services-documentation-evidence/get-contact-requests.png)
+
+![Acción: Iniciar sesión (POST /api/v1/auth/sign-in)](assets/cap7/sprint1/services-documentation-evidence/post-sign-in.png)
+
+![Acción: Restablecer contraseña (POST /api/v1/auth/reset-password)](assets/cap7/sprint1/services-documentation-evidence/post-reset-password.png)
+
+![Acción: Resumen del dashboard de monitoreo (GET /api/v1/stores/{storeId}/dashboard-summary)](assets/cap7/sprint1/services-documentation-evidence/get-dashboard-summary.png)
+
+
+---
+
+### 7.2.2.7. Software Deployment Evidence for Sprint Review
+
+En el **Sprint 2** se trabajó en la preparación y automatización del despliegue y distribución de los productos digitales, incluyendo la inicialización de Firebase y el pipeline de App Distribution, el ajuste de disparadores de distribución hacia la rama principal, la fijación de la versión de Flutter y corrección de análisis en CI, así como el perfil de ejecución de producción en Compose
+
+
+* **Actividades realizadas en el Sprint 2:**
+  * Inicialización de Firebase y configuración de pipeline de *App Distribution* (`4495b2c`), restringiendo el disparador de distribución a la rama `main` (`9690b45`).
+  * Ajuste de flujos de integración continua fijando la versión de Flutter y resolviendo fallos de análisis estático (`15f9ce6`).
+  * Incorporación del perfil `production-watch` en la configuración de Compose (`14a4802`)
+  
+![Demo Aplicación Web](assets-emergentes/front1.jpeg)
+\
+![Demo Aplicación Web](assets-emergentes/front2.jpeg)
+\
+![Demo Aplicación Web](assets-emergentes/front3.jpeg)
+\
+![Demo Aplicación Web](assets-emergentes/front4.jpeg)
+
+---
+
+### 7.2.2.8. Team Collaboration Insights during Sprint
+
+El desarrollo del **Sprint 2** se llevó a cabo mediante commits incrementales, trabajo coordinado entre las aplicaciones móvil y web, actualización paralela de documentación y ajustes de integración/despliegue, registrando participación de los miembros del equipo en las distintas funcionalidades y productos del sprint
+
+
+* **GitHub Analytics & Commits Screenshots:** `[Insertar capturas de analíticos de colaboración y commits en GitHub del Sprint 2]`
+* **Participación por integrante y productos:**
+  * **Legendnt1:** Participó en la aplicación móvil (`test: update widget tests...`, `test(worker): cover emergency panel...`, `refactor(nav): show icon-only items...`, `feat(worker): add emergency panel...`, `cce5d24`, `style: apply dart format...`), en la aplicación web (telemetría en vivo e histórica, plano del local, alertas, notificaciones, turnos/roster, claves de dispositivo, i18n y `production-watch`) y en documentación técnica/API/SignalR/KL-20.
+  * **WiDDsito:** Participó en la aplicación móvil (`Implement ElectroLink worker mobile flow`, `Add worker emergency guide and kitchen card imagery`, `Redesign ElectroLink worker mobile experience`, `feat: redesign worker sign-in and onboarding`, `feat: integrate telemetry and staff and worker navigation`, además del commit inicial `first commit`).
+  * **Franz2308:** Participó en la aplicación móvil (`docs: Enhance anomaly report functionality and integrate photo handling`, `Add worker QR onboarding and fix Flutter Web startup`, `docs: Update API documentation for notification channels, alert management, and n8n integration`) y en la aplicación web (`docs: Update frontend integration from backend`, `feat: add worker invite functionality with QR code generation`, `Merge branch 'develop'`, `feat(shifts): add QR code scanning functionality for worker invites`, `fix(shifts): center the QR code in the scan dialog`).
+  * `[Completar el detalle de participación de los demás miembros del equipo según corresponda en todos los productos del sprint]`.
+
+![Captura: Analíticos de contribución (commits por integrante) del repositorio project-landing-page](assets/cap7/sprint1/team-collaboration-insights/contributors-landing-page.png)
+
+![Captura: Analíticos de contribución (commits por integrante) del repositorio project-backend-api](assets/cap7/sprint1/team-collaboration-insights/contributors-backend-api.png)
+
+![Captura: Analíticos de contribución (commits por integrante) del repositorio project-frontend-web](assets/cap7/sprint1/team-collaboration-insights/contributors-frontend-web.png)
+
+---
 
 ## 7.3. Validation Interviews
 
